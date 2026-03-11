@@ -14,6 +14,10 @@
 .logo:hover {
   filter: drop-shadow(0 0 2em #646cffaa);
 }
+.logo.solid {
+  height: 24em;
+  padding: 1.5em;
+}
 .logo.solid:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
